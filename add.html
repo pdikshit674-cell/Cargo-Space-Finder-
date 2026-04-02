@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Container</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar"></div>
+
+<div class="main-container">
+
+    <!-- AI SECTION -->
+    <div class="section">
+        <h2>Find Best Container 🤖</h2>
+
+        <input id="aiRoute" placeholder="Route">
+        <input id="aiSpace" placeholder="Space">
+        <input id="aiBudget" placeholder="Budget">
+
+        <button onclick="findBestContainer()">Find</button>
+
+        <div id="aiResult"></div>
+    </div>
+
+    <!-- CONTAINER SECTION -->
+    <div class="section">
+        <h2>Available Containers 🚚</h2>
+
+        <div id="containerList" class="container-list"></div>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+<script>
+setupNavbar();
+loadContainers();
+</script>
+
+</body>
+
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+

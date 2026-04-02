@@ -1,0 +1,32 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+*.code-workspace
+
+# R related (your project had these)
+.Rproj.user
+.Rhistory
+.RData
+*.Rproj
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files
+.env
+
+# Node modules (future use)
+node_modules/
+
+# Firebase cache (optional)
+.firebase/
+
+# Misc
+ht
